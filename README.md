@@ -123,19 +123,9 @@ POST /predict
 
 ---
 
-## Deployment
+## Deployment:
 
-This API is deployed on **Render** (free tier).
-
-Live URL: `https://your-app-name.onrender.com/docs`
-
-To deploy your own instance:
-1. Fork this repo
-2. Create a new Web Service on [render.com](https://render.com)
-3. Set build command: `pip install -r requirements.txt`
-4. Set start command: `uvicorn app:app --host 0.0.0.0 --port 10000`
-
----
+URL: http://127.0.0.1:8000/docs#/
 
 ## Author
 
